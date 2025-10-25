@@ -1,0 +1,29 @@
+[workspace]
+members = ["lineprof-core", "lineprof-macro"]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+authors = ["Zacharias Boehler <rustonbsd@mailfence.com>"]
+license = "MIT"
+repository = "https://github.com/rustonbsd/lineprof"
+
+[workspace.dependencies]
+lineprof-core = { path = "lineprof-core" }
+lineprof-macro = { path = "lineprof-macro" }
+
+[package]
+name = "lineprof"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "A line profiler for Rust"
+keywords = ["profiling", "performance", "benchmark"]
+categories = ["development-tools::profiling"]
+
+[dependencies]
+lineprof-core.workspace = true
+lineprof-macro.workspace = true

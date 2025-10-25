@@ -1,0 +1,10 @@
+[package]
+name = "lineprof-macro"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "lineprof macro library"
+
+[dependencies]
